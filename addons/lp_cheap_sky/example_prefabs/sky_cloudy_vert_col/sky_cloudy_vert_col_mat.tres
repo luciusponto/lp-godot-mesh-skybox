@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://br77cdi5sjjud"]
+
+[ext_resource type="Shader" uid="uid://cfl5w4yyr01vf" path="res://addons/lp_cheap_sky/shaders/vert_col_emission_no_fog.gdshader" id="1_gj7tq"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_gj7tq")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dpa00es6fckj0"]
+
+[ext_resource type="Material" uid="uid://ds8y5q0sc0mvr" path="res://addons/lp_cheap_sky_examples/sky_cloudy_uv/sky_cloudy_uv_mat.tres" id="2_frt7f"]
+[ext_resource type="Script" uid="uid://chhtkuhot38fg" path="res://addons/lp_cheap_sky/scripts/spatial_background.gd" id="2_s4vou"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_tauv1"]
+flip_faces = true
+radius = 1.0
+height = 2.0
+
+[node name="SkyDomeUvCloudy" type="MeshInstance3D" unique_id=834917774]
+cast_shadow = 0
+extra_cull_margin = 16384.0
+mesh = SubResource("SphereMesh_tauv1")
+surface_material_override/0 = ExtResource("2_frt7f")
+script = ExtResource("2_s4vou")

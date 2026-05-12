@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cny8u626foyla"]
+
+[ext_resource type="Shader" uid="uid://c84ynrt4cyh1k" path="res://addons/lp_cheap_sky/shaders/spatial_cubemap_sky.gdshader" id="1_kbw4k"]
+[ext_resource type="CompressedCubemap" uid="uid://dnvd8pesum81b" path="res://addons/lp_cheap_sky/example_prefabs/sky_cloudy_cubemap/cloudy_cubemap_128_192.webp" id="2_kbw4k"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_kbw4k")
+shader_parameter/main_tex = ExtResource("2_kbw4k")

@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ds8y5q0sc0mvr"]
+
+[ext_resource type="Shader" uid="uid://dmmm1nyq1hsla" path="res://addons/lp_cheap_sky/shaders/sky_dome_unlit_tex.gdshader" id="1_tou07"]
+[ext_resource type="Texture2D" uid="uid://bjm3kgslgqkgn" path="res://addons/lp_cheap_sky_examples/sky_cloudy_uv/sky_cloudy_uv_512.webp" id="2_mhsax"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_tou07")
+shader_parameter/main_tex = ExtResource("2_mhsax")
