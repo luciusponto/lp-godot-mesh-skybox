@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ccwlheuxhxgf7"]
 
-[ext_resource type="Material" uid="uid://8abt3m4p5dv7" path="res://addons/lp_cheap_sky/example_prefabs/sky_belfast_sunrise_vert_col/sky_clear_noon_vert_col_mat.tres" id="1_mu2ex"]
+[ext_resource type="Material" uid="uid://b3pnscfh1lgr4" path="res://addons/lp_cheap_sky/example_prefabs/sky_clear_noon_vert_col/sky_clear_noon_vert_col_mat.tres" id="1_mu2ex"]
 [ext_resource type="ArrayMesh" uid="uid://b7euemotekhma" path="res://addons/lp_cheap_sky/example_prefabs/sky_clear_noon_vert_col/sky_clear_noon_vert_col.obj" id="2_mu2ex"]
 [ext_resource type="Script" uid="uid://chhtkuhot38fg" path="res://addons/lp_cheap_sky/scripts/spatial_background.gd" id="3_p1lbl"]
 
